@@ -13,8 +13,9 @@ Usage
 
 ```
 afs_util 0.1.0
-Usage: afs_util (-e|-p) INPUT OUTPUT
-
+Usage:
+afs_util -e *.afs       Extracts each AFS archive into a folder with the same name as the archive
+afs_util -p folder      Packs the specified folder into an AFS archive with the same name as the folder
 Options:
     -e, --extract       Extract afs file
     -p, --pack          Pack afs file
