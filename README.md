@@ -1,7 +1,7 @@
 afs_util
 ========
 
-A tool to pack and unpack afs archives.
+A tool to unpack and repack AFS archives, forked from Isaac-Lozano/afs_util
 
 Download
 --------
